@@ -112,21 +112,23 @@ function Project() {
                 Live site &#8599;
               </h2>
             </div>
-            <div className="details h-screen max-md:h-full max-md:py-10 text-white text-3xl font-bold">
-              <div className="box w-3/4 max-md:w-full max-md:px-2">
-                <img className="w-full" draggable="false" src={xpend} alt="Xpend Expense Tracker" />
-                <h2 className="text-2xl font-rmneue mt-3 font-thin flex items-center justify-between">Xpend <span className="font-pptelegraf text-[12px] text-[#6A6A6A]">Full-Stack Web App (Ongoing)</span></h2>
-                <p className="text-sm font-thin font-pptelegraf text-[#FFFFFF75]">An ongoing full-stack expense tracking application designed to manage personal finances, track spending, and visualize budgets.</p>
-                <div className="flex flex-wrap mt-2 gap-2 sm:gap-4">
-                  <span className="text-sm font-thin max-sm:text-[10px] font-pptelegraf text-white border border-[#474747] p-1 px-2 rounded-lg">REACT</span>
-                  <span className="text-sm font-thin max-sm:text-[10px] font-pptelegraf text-white border border-[#474747] p-1 px-2 rounded-lg">JAVASCRIPT</span>
-                  <span className="text-sm font-thin max-sm:text-[10px] font-pptelegraf text-white border border-[#474747] p-1 px-2 rounded-lg">TAILWIND CSS</span>
-                  <span className="text-sm font-thin max-sm:text-[10px] font-pptelegraf text-white border border-[#474747] p-1 px-2 rounded-lg">NODE JS</span>
-                  <span className="text-sm font-thin max-sm:text-[10px] font-pptelegraf text-white border border-[#474747] p-1 px-2 rounded-lg">EXPRESS JS</span>
-                  <span className="text-sm font-thin max-sm:text-[10px] font-pptelegraf text-white border border-[#474747] p-1 px-2 rounded-lg">MONGODB</span>
+            <a href="https://xpend.vercel.app/" target="_blank" rel="noopener noreferrer">
+              <div className="details h-screen max-md:h-full max-md:py-10 text-white text-3xl font-bold">
+                <div className="box w-3/4 max-md:w-full max-md:px-2">
+                  <img className="w-full" draggable="false" src={xpend} alt="Xpend Expense Tracker" />
+                  <h2 className="text-2xl font-rmneue mt-3 font-thin flex items-center justify-between">Xpend <span className="font-pptelegraf text-[12px] text-[#6A6A6A]">Full-Stack Web App (Ongoing)</span></h2>
+                  <p className="text-sm font-thin font-pptelegraf text-[#FFFFFF75]">An ongoing full-stack expense tracking application designed to manage personal finances, track spending, and visualize budgets.</p>
+                  <div className="flex flex-wrap mt-2 gap-2 sm:gap-4">
+                    <span className="text-sm font-thin max-sm:text-[10px] font-pptelegraf text-white border border-[#474747] p-1 px-2 rounded-lg">REACT</span>
+                    <span className="text-sm font-thin max-sm:text-[10px] font-pptelegraf text-white border border-[#474747] p-1 px-2 rounded-lg">JAVASCRIPT</span>
+                    <span className="text-sm font-thin max-sm:text-[10px] font-pptelegraf text-white border border-[#474747] p-1 px-2 rounded-lg">TAILWIND CSS</span>
+                    <span className="text-sm font-thin max-sm:text-[10px] font-pptelegraf text-white border border-[#474747] p-1 px-2 rounded-lg">NODE JS</span>
+                    <span className="text-sm font-thin max-sm:text-[10px] font-pptelegraf text-white border border-[#474747] p-1 px-2 rounded-lg">EXPRESS JS</span>
+                    <span className="text-sm font-thin max-sm:text-[10px] font-pptelegraf text-white border border-[#474747] p-1 px-2 rounded-lg">MONGODB</span>
+                  </div>
                 </div>
               </div>
-            </div>
+            </a>
             <a href="https://kanbanflowx.vercel.app/login" target="_blank" rel="noopener noreferrer">
               <div className="details h-screen max-md:h-full max-md:py-10 text-white text-3xl font-bold">
                 <div className="box w-3/4 max-md:w-full max-md:px-2">
