@@ -1,6 +1,7 @@
 import React, { useRef, useEffect } from 'react';
 import SplitType from 'split-type';
 import gsap from 'gsap';
+import ScrollTrigger from 'gsap/ScrollTrigger';
 import LineWrapper from '../components/LineWrapper';
 import sparkle from '../assets/sparkle.svg';
 import space from '../assets/spacetravel.mp4';
@@ -13,43 +14,62 @@ function About() {
   const textRef2 = useRef(null);
 
   useEffect(() => {
-    // Determine if the screen width is small
-    const isSmallScreen = window.innerWidth < 768;
+    let split1;
+    let split2;
+    let ctx;
+    let resizeTimer;
 
-    // Set SplitType based on screen size
-    const split1 = new SplitType(textRef1.current, {
-      types: 'lines',
-      tagName: 'span',
-      // Increase the number of lines for smaller screens if needed
-      lineClass: isSmallScreen ? 'small-line' : 'line',
-    });
-    const split2 = new SplitType(textRef2.current, {
-      types: 'lines',
-      tagName: 'span',
-      lineClass: isSmallScreen ? 'small-line' : 'line',
-    });
+    const initAnimation = () => {
+      if (ctx) ctx.revert();
+      if (split1) split1.revert();
+      if (split2) split2.revert();
 
-    const allLines = [...split1.lines, ...split2.lines];
+      const isSmallScreen = window.innerWidth < 768;
 
-    // GSAP animation settings
-    gsap.from(allLines, {
-      y: isSmallScreen ? 30 : 50, // Smaller offset for smaller screens
-      opacity: 0,
-      stagger: isSmallScreen ? 0.08 : 0.1, // Adjust stagger timing
-      duration: 1,
-      ease: 'power1.out',
-      scrollTrigger: {
-        trigger: textRef1.current,
-        start: 'top 100%',
-        toggleActions: 'restart none play none',
-        immediateRender: true,
-      },
-    });
+      split1 = new SplitType(textRef1.current, {
+        types: 'lines',
+        tagName: 'span',
+        lineClass: isSmallScreen ? 'small-line' : 'line',
+      });
+      split2 = new SplitType(textRef2.current, {
+        types: 'lines',
+        tagName: 'span',
+        lineClass: isSmallScreen ? 'small-line' : 'line',
+      });
 
-    // Cleanup function
+      const allLines = [...split1.lines, ...split2.lines];
+
+      ctx = gsap.context(() => {
+        gsap.from(allLines, {
+          y: isSmallScreen ? 30 : 50,
+          opacity: 0,
+          stagger: isSmallScreen ? 0.08 : 0.1,
+          duration: 1,
+          ease: 'power1.out',
+          scrollTrigger: {
+            trigger: textRef1.current,
+            start: 'top 90%',
+            toggleActions: 'restart none play none',
+          },
+        });
+      });
+    };
+
+    initAnimation();
+
+    const handleResize = () => {
+      clearTimeout(resizeTimer);
+      resizeTimer = setTimeout(initAnimation, 200);
+    };
+
+    window.addEventListener('resize', handleResize);
+
     return () => {
-      split1.revert();
-      split2.revert();
+      clearTimeout(resizeTimer);
+      window.removeEventListener('resize', handleResize);
+      if (ctx) ctx.revert();
+      if (split1) split1.revert();
+      if (split2) split2.revert();
     };
   }, []);
 
