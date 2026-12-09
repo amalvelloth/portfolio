@@ -48,7 +48,7 @@ function Contact() {
                 <a href="https://github.com/amalvelloth" className="text-white hover:underline">GitHub</a>
                 <a href="https://behance.net/amalvelloth" className="text-white hover:underline">Behance</a>
               </div>
-              <a href="" className="bg-[#D6E0FF] lg:ml-10 py-3 px-4 text-black hover:underline">Let's collaborate</a>
+              <a href="https://www.linkedin.com/in/amal-v-354356310/" target="_blank" rel="noopener noreferrer" className="bg-[#D6E0FF] lg:ml-10 py-3 px-4 text-black hover:underline">Let's collaborate</a>
             </div>
           </div>
         </div>
