@@ -40,14 +40,14 @@ function Contact() {
         {/* Contact Information */}
         <div className="relative z-10 container py-12 max-md:py-16 max-md:pb-24">
           <div className="name w-3/4 m-auto flex justify-between items-center max-md:flex-col font-pptelegraf">
-            <div className="flex text-5xl items-center justify-center max-md:mb-8 max-md:w-full mb-0">
+            <div className="flex text-8xl font-Dimentions items-center justify-center max-md:mb-8 max-md:w-full mb-0">
               AMAL V
             </div>
             <div className="flex justify-between items-center max-lg:flex-col max-md:gap-6 md:gap-4 max-w-[400px] max-md:w-full max-md:justify-between">
-              <div className='flex justify-between items-center w-full'>
-                <a href="https://www.linkedin.com/in/amal-v-354356310/" className="text-white hover:underline">Linkedin</a>
-                <a href="https://github.com/amalvelloth" className="text-white hover:underline">GitHub</a>
-                <a href="https://behance.net/amalvelloth" className="text-white hover:underline">Behance</a>
+              <div className='flex justify-between items-center w-full gap-6'>
+                <a href="https://www.linkedin.com/in/amal-v-354356310/" className="text-white hover:underline">Lin<span>k</span>edi<span>n</span></a>
+                <a href="https://github.com/amalvelloth" className="text-white hover:underline">Git<span>H</span>ub</a>
+                <a href="https://behance.net/amalvelloth" className="text-white hover:underline"><span>B</span><span>e</span>hanc<span>e</span></a>
               </div>
               <a href="https://www.linkedin.com/in/amal-v-354356310/" target="_blank" rel="noopener noreferrer" className="bg-[#D6E0FF] lg:ml-10 py-3 px-4 text-black hover:underline">Let's collaborate</a>
               <a href={resumePdf} download="Amal_V_Frontend_Developer_Resume.pdf" className="border border-[#D6E0FF] py-3 px-4 text-[#D6E0FF] hover:underline">Download Resume</a>

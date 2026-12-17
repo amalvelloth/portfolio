@@ -103,7 +103,7 @@ function About() {
               <h2 className='text-xl'>I DO</h2>
               <h2 className='text-5xl text-[#CECECE]'>IMME<span className='font-gridular'>R</span>SIVE</h2>
             </div>
-            <h2 className='text-5xl text-end font-rmneue'>WEBSITES</h2>
+            <h2 className='text-5xl text-end font-rmneue'><span>W</span>EBSITES</h2>
           </div>
           <div className="m-2">
             <img

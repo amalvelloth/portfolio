@@ -19,7 +19,7 @@ function ContactButton() {
     const scrollPosition = window.scrollY;
     const windowHeight = window.innerHeight;
     const isMobile = window.innerWidth <= 768;
-    const scrollThreshold = isMobile ? 0.80 : 0.60;
+    const scrollThreshold = isMobile ? 1.2 : 0.95;
     if (scrollPosition > windowHeight * scrollThreshold) {
       setIsVisible(false);
     } else {
@@ -38,7 +38,7 @@ function ContactButton() {
 
   return (
     <button
-      style={{ opacity: isVisible ? 1 : 0, transition: 'opacity 0.2s ease-out' }}
+      style={{ opacity: isVisible ? 1 : 0, pointerEvents: isVisible ? 'auto' : 'none', transition: 'opacity 0.2s ease-out' }}
       className="z-50  pulse-shadow hover:cursor m-4 fixed rounded-full right-4 bottom-4 w-24 h-24 md:w-32 md:h-32 flex items-center justify-center text-white bg-black border-[0.5px] border-[#9D9C9A]"
       onClick={handleNavigation} 
     >

@@ -99,9 +99,9 @@ function Project() {
         <div className="gallery flex max-md:flex-col min-h-screen relative z-10">
           {/* Left image block */}
           <div className="leftblock w-[30%] h-[100vh] max-md:h-full max-md:w-full max-md:items-start flex flex-col items-center justify-center text-white">
-            <div className="title p-2">
+            <div className="title p-2 pt-6 md:pt-none">
               <h1 className="text-3xl font-bold">Projects</h1>
-              <h1 className="text-2xl font-thin">Turning ideas into <br /> interactive web design concepts</h1>
+              <h1 className="text-2xl pt-2   font-thin">Building end-to-end digital products <br /> with clean code and thoughtful design</h1>
             </div>
           </div>
 

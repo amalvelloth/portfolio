@@ -78,6 +78,12 @@ iframe[src*="vercel"] {
 #home p span {
   font-family: Gridular;
 }
+#contact .name a span {
+  font-family: Gridular;
+}
+#about .container h2 span {
+  font-family: Gridular;
+}
 
 .fancy-menu {
   position: fixed;
