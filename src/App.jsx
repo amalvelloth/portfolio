@@ -147,7 +147,7 @@ function LoadingScreen({ onComplete }) {
           <span className="inline-block w-2 h-2 rounded-full bg-white animate-pulse"></span>
           PORTFOLIO &copy; 2024
         </span>
-        <span>INITIALIZING EXPERIENCE</span>
+        <span className="text-right">INITIALIZING EXPERIENCE</span>
       </div>
 
       {/* Center Content */}
