@@ -142,8 +142,8 @@ function LoadingScreen({ onComplete }) {
       className="fixed inset-0 z-[99999] flex flex-col justify-between bg-black text-white p-6 md:p-10 select-none overflow-hidden"
     >
       {/* Top Bar */}
-      <div className="flex justify-between items-center text-xs md:text-sm font-mono tracking-widest text-[#888888] uppercase">
-        <span className="flex items-center gap-2">
+      <div className="flex justify-between items-center text-xs md:text-sm font-mono tracking-widest text-[#888888] uppercase p-1 md:p-0">
+        <span className="flex items-start gap-2">
           <span className="inline-block w-2 h-2 rounded-full bg-white animate-pulse"></span>
           PORTFOLIO &copy; 2024
         </span>
@@ -180,7 +180,7 @@ function LoadingScreen({ onComplete }) {
           <span>SYSTEM // BUFFERING ASSETS</span>
         </div>
 
-        <div className="text-right ml-auto">
+        <div className="text-right ml-auto p-1 md:p-0">
           <span className="text-5xl md:text-7xl font-mono font-bold tracking-tight text-white">
             {displayProgress}
           </span>
